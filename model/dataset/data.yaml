@@ -1,0 +1,7 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['item_price', 'total', 'item_subtotal', 'item_quantity', 'item_name']
+
